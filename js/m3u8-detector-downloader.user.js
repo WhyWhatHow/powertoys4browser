@@ -3,7 +3,7 @@
 // @name:zh-CN   m3u8视频侦测下载器
 // @name:zh-TW   m3u8視頻偵測下載器
 // @name:en      M3U8 Video Detector and Downloader
-// @version      1.4.7
+// @version      1.4.8
 // @description  自动检测页面m3u8视频并进行完整下载。检测到m3u8链接后会自动出现在页面右上角位置，点击下载即可跳转到m3u8下载器。
 // @description:zh-TW  自動檢測頁面m3u8視頻並進行完整下載。檢測到m3u8鏈接後會自動出現在頁面右上角位置，點擊下載即可跳轉到m3u8下載器。
 // @description:en  Automatically detect the m3u8 video of the page and download it completely. Once detected the m3u8 link, it will appear in the upper right corner of the page. Click download to jump to the m3u8 downloader.
@@ -11,10 +11,11 @@
 // @updateURL    https://raw.githubusercontent.com/WhyWhatHow/powertoys4browser/master/js/m3u8-detector-downloader.user.js
 // @downloadURL  https://raw.githubusercontent.com/WhyWhatHow/powertoys4browser/master/js/m3u8-detector-downloader.user.js
 // @author       whywhathow
+// @license      MIT
 // @namespace    https://mvideo.whywhathow.fun/
 // @homepage     https://mvideo.whywhathow.fun/
 // @match        *://*/*
-// @require      https://mvideo.whywhathow.fun/vendor/m3u8-parser.min.js
+// @require      https://mvideo.whywhathow.fun/vendor/m3u8-parser.min.js#sha256-EHt9nh70BIO94UrE56NBlBUPd4ca0a0BJ1ClXzvPwwg=
 // @connect      *
 // @grant        unsafeWindow
 // @grant        GM_openInTab
